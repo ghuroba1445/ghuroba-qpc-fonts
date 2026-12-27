@@ -1,0 +1,3 @@
+QPC V4 Tajweed page fonts p1.ttf–p604.ttf.
+Source: QUL resource "QPC V4 Tajweed Font", downloaded by the user.
+QUL lists the resource licence as Sadaqa-e-Jaria. Preserve this notice and verify source terms before redistribution.
